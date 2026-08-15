@@ -1,3 +1,6 @@
+
+</think>
+
 # autocheck
 Following AUTOSAR guidelines can be easy and free!
 
@@ -66,7 +69,7 @@ $ git submodule update src/tools/autocheck-plugins
 Run the `build.sh` script located in the project root directory to automatically initialize the submodule, build llvm and build autocheck:
 
 ```console
-$ ./autocheck/build.sh
+$ ./build.sh
 ```
 
 After the first build, you can just run `ninja` or `ninja autocheck` to compile again
